@@ -1,0 +1,2 @@
+terraform plan -input=false -var-file=dev.tfvars
+
