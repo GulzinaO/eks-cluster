@@ -1,8 +1,8 @@
-# Ticket: [Terraform + GHA] Create EKS Cluster on AWS
+#[Terraform + GHA] Create EKS Cluster on AWS
 
 ## Overview
 
-This ticket covers the creation and configuration of an Amazon Elastic Kubernetes Service (EKS) cluster from scratch. The work includes the setup of self-managed nodes, AWS SSO integration for cluster access, and the automation of resources using Terraform. Additionally, configuration of EKS add-ons and the `aws-auth` ConfigMap for access management is included.
+This project covers the creation and configuration of an Amazon Elastic Kubernetes Service (EKS) cluster from scratch. The work includes the setup of self-managed nodes, AWS SSO integration for cluster access, and the automation of resources using Terraform. Additionally, configuration of EKS add-ons and the `aws-auth` ConfigMap for access management is included.
 
 ## Tasks Completed
 
